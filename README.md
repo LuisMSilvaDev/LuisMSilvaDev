@@ -1,71 +1,33 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
+  <img width="100%" src="./assets/banner-light.svg" alt="Hey, I'm Luís. A small .NET robot, drawn in dots like a hologram, says: it works on my machine." />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark.svg" />
+  <img width="100%" src="./assets/about-light.svg" alt="Software developer at Emagine. I speak fluent C# and .NET, and React with an accent. I play padel, where hitting the wall is a strategy. The rest is games, music and comedy." />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/toolbox-dark.svg" />
+  <img width="100%" src="./assets/toolbox-light.svg" alt="My toolbox: C#, Python, TypeScript, JavaScript, HTML, CSS, PostgreSQL, MongoDB, Azure, .NET, Node.js, Express, React, Next.js, Git, GitHub, Jenkins and Postman." />
+</picture>
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&text=Hello!&height=100&section=header"/>
+  <a href="https://www.linkedin.com/in/lu%C3%ADs-silva-dev"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/linkedin-dark.svg" /><img height="48" src="./assets/linkedin-light.svg" alt="LinkedIn" /></picture></a>
+  &nbsp;
+  <a href="https://www.instagram.com/_legion75_/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/instagram-dark.svg" /><img height="48" src="./assets/instagram-light.svg" alt="Instagram" /></picture></a>
 </p>
 
 <div align="center">
-  
-  [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=27&duration=6000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=600&height=40&lines=Let's+Connect+and+have+a+Chat!)](https://git.io/typing-svg)
-
-  <a href="https://github.com/luismsilvadev">
-  <img height="50" src="https://user-images.githubusercontent.com/46517096/166972883-f5f1d88c-0246-4374-88ac-ded0f2cf0699.png"/>
-</a>
-<a href="http://www.linkedin.com/in/luís-silva-dev">
-  <img height="50" src="https://user-images.githubusercontent.com/46517096/166973395-19676cd8-f8ec-4abf-83ff-da8243505b82.png"/>
-</a>
-<a href="https://www.instagram.com/_legion75_/">
-  <img height="50" src="https://user-images.githubusercontent.com/46517096/166974368-9798f39f-1f46-499c-b14e-81f0a3f83a06.png"/>
-</a>
-  <p>
-    
-  ![Profile Views](https://komarev.com/ghpvc/?username=luismsilvadev&abbreviated=true&color=lightgrey&style=flat-square&label=Profile+Views)
-  [![GitHub followers](https://img.shields.io/github/followers/luismsilvadev?style=social)](https://github.com/luismsilvadev)
-  
-  </p>
-  
+<details>
+<summary>Do not open this</summary>
+<br />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/clown-dark.svg" />
+  <img height="150" src="./assets/clown-light.svg" alt="A clown" />
+</picture>
+<br /><br />
+You also deploy on Fridays, don't you?
+</details>
 </div>
-
----
-
-```yaml
-name: Luis Silva
-located_in: Portugal
-current_job: Software Developer
-education:
-  [
-    "Self-Taught Developer",
-    "Professional Education, Technical Computer Programmer",
-    "Bachelor's in Computer Systems Engineering",
-  ]
-company: eSchooling
-
-fields_of_interests:
-  [
-    "Backend Development",
-    "API Development",
-    "Web Services",
-    "Performance Engineering",
-    "Code Quality",
-  ]
-technical_background:
-  [
-    "Software Developer"
-    "Intern - Software Developer - eSchooling",
-    "Intern - Software Developer - Cápsula",
-  ]
-  
-currently_learning: ["NestJs, MongoDB, and React Native"]
-2025 Goals: ["Complete some Projects and learn new Technologies."]
-hobbies: ["Gaming", "Music", "Padel", "Comedy"]
-```
-  
----
-
-<p align="center">
-  <a href="https://github.com/luismsilvadev">
-    <img src="https://skillicons.dev/icons?i=azure,cs,dotnet,express,git,jenkins,jquery,mongodb,nestjs,nodejs,postgres,postman,py,ts&theme=dark&perline=14" />
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"/>
-</p>
