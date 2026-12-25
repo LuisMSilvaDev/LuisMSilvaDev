@@ -14,7 +14,7 @@
 </picture>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/lu%C3%ADs-silva-dev"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/linkedin-dark.svg" /><img height="48" src="./assets/linkedin-light.svg" alt="LinkedIn" /></picture></a>
+  <a href="https://www.linkedin.com/in/luis-silva-dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/linkedin-dark.svg" /><img height="48" src="./assets/linkedin-light.svg" alt="LinkedIn" /></picture></a>
   &nbsp;
   <a href="https://www.instagram.com/_legion75_/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/instagram-dark.svg" /><img height="48" src="./assets/instagram-light.svg" alt="Instagram" /></picture></a>
 </p>
