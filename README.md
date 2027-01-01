@@ -5,7 +5,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark.svg" />
-  <img width="100%" src="./assets/about-light.svg" alt="Software developer at Emagine. I speak fluent C# and .NET, and React with an accent. I play padel, where hitting the wall is a strategy. The rest is games, music and comedy." />
+  <img width="100%" src="./assets/about-light.svg" alt="Software developer. I speak fluent C# and .NET, and React with an accent. I play padel, where hitting the wall is a strategy. The rest is games, music and comedy." />
 </picture>
 
 <picture>
